@@ -1,0 +1,25 @@
+# Script by Andro
+# WhatsApp Spam Tool – Kirim pesan otomatis ke WhatsApp Web
+
+import pyautogui
+import time
+import random
+
+print("=" * 50)
+print("      SCRIPT BY ANDRO - WA SPAM TOOL")
+print("=" * 50)
+
+# Pesan yang akan dikirim berulang
+message = input("Masukkan pesan spam: ")
+count = int(input("Jumlah pengiriman: "))
+
+print("\nPeringatan: Buka WhatsApp Web dan klik pada kotak chat target dalam 5 detik...")
+time.sleep(5)
+
+for i in range(count):
+    pyautogui.typewrite(message)
+    pyautogui.press("enter")
+    time.sleep(random.uniform(0.1, 0.3))  # jeda kecil
+
+print(f"\n[✓] Spam selesai! {count} pesan terkirim.")
+print("Script by Andro - Hanya untuk yang sudah buy.")
